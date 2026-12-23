@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="محمد مرغاد — مطور برمجيات متخصص في بناء مواقع الويب، الأنظمة الخلفية، واجهات API، والتطبيقات الرقمية العصرية.">
+  <meta name="theme-color" content="#080d14">
+  <title>محمد مرغاد | مطور برمجيات</title>
+
+  <!-- أيقونة الموقع (Favicon) باستخدام الشعار المرفوع -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+
+  <!-- الخطوط العربية وخط الكود -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- شريط تقدم التمرير -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- القائمة العلوية -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <!-- الشعار يعمل كأيقونة للعودة إلى الصفحة الرئيسية (Home) -->
+      <a href="#home" class="brand" id="logoHome" aria-label="الرئيسية — العودة إلى أعلى الصفحة" title="الرئيسية (Home)">
+        <img src="assets/logo.png" alt="شعار الموقع — الرئيسية" class="brand__logo" width="780" height="444">
+        <span class="brand__home-tag">الرئيسية</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link active">التقديم</a>
+        <a href="#services" class="nav-link">خدماتي</a>
+        <a href="#stack" class="nav-link">التقنيات</a>
+        <a href="#projects" class="nav-link">أعمالي</a>
+        <a href="#process" class="nav-link">منهجيتي</a>
+        <a href="#contact" class="nav-link">تواصل</a>
+        <a href="#contact" class="btn btn--primary btn--sm nav-links__cta">اطلب خدمة</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل المظهر الفاتح والداكن" title="تبديل المظهر">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn--primary btn--sm navbar__cta">اطلب خدمة</a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         القسم التقديمي / الرئيسية (Home & Presentation)
+         ================================================================ -->
+    <section class="hero presentation" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--lime"></div>
+        <div class="hero__glow hero__glow--cyan"></div>
+        <div class="hero__glow hero__glow--coral"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            متاح حالياً لمشاريع تطوير البرمجيات
+          </div>
+
+          <h1 class="hero__title">
+            مرحباً، أنا <span class="text-gradient">محمد مرغاد</span>
+            <span class="hero__role">مطور برمجيات أبني تطبيقات ومواقع سريعة وعصرية</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            أحوّل الأفكار والمتطلبات التقنية إلى منتجات برمجية موثوقة، نظيفة الكود، وقابلة للتوسع — بدءاً من واجهات الويب التفاعلية المتجاوبة وحتى الأنظمة الخلفية وقواعد البيانات وواجهات برمجة التطبيقات (APIs).
+          </p>
+
+          <div class="hero__actions">
+            <a href="#services" class="btn btn--primary btn--lg">
+              استكشف خدماتي
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn--secondary btn--lg">معرض الأعمال</a>
+          </div>
+
+          <div class="hero__metrics">
+            <div class="metric-item">
+              <strong data-target="45" data-prefix="+">0</strong>
+              <span>مشروع برمجي منجز</span>
+            </div>
+            <span class="metric-divider" aria-hidden="true"></span>
+            <div class="metric-item">
+              <strong data-target="99" data-suffix="%">0</strong>
+              <span>استقرار وأداء عالٍ</span>
+            </div>
+            <span class="metric-divider" aria-hidden="true"></span>
+            <div class="metric-item">
+              <strong data-target="5" data-prefix="+">0</strong>
+              <span>سنوات في البرمجة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- نافذة عرض برمجية تفاعلية (Presentation Visual) -->
+        <div class="hero__visual reveal reveal--delay">
+          <div class="code-window">
+            <div class="code-window__header" dir="ltr">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="code-tabs" role="tablist" aria-label="ملفات العرض البرمجي">
+                <button type="button" class="code-tab is-active" role="tab" aria-selected="true" data-tab="profile">developer.js</button>
+                <button type="button" class="code-tab" role="tab" aria-selected="false" data-tab="services">services.json</button>
+                <button type="button" class="code-tab" role="tab" aria-selected="false" data-tab="stack">stack.ts</button>
+              </div>
+            </div>
+
+            <div class="code-window__body" dir="ltr">
+              <pre class="code-panel is-active" data-panel="profile"><code><span class="tk-kw">const</span> <span class="tk-id">developer</span> = {
+  <span class="tk-prop">name</span>: <span class="tk-str">"Mohamed Merghad"</span>,
+  <span class="tk-prop">role</span>: <span class="tk-str">"Full-Stack Software Developer"</span>,
+  <span class="tk-prop">focus</span>: [<span class="tk-str">"Web Apps"</span>, <span class="tk-str">"REST APIs"</span>, <span class="tk-str">"UI/UX"</span>],
+  <span class="tk-prop">rtlReady</span>: <span class="tk-bool">true</span>,
+  <span class="tk-prop">cleanCode</span>: <span class="tk-bool">true</span>,
+
+  <span class="tk-fn">buildProduct</span>(<span class="tk-param">idea</span>) {
+    <span class="tk-kw">return</span> {
+      <span class="tk-prop">performance</span>: <span class="tk-str">"Fast & Optimized"</span>,
+      <span class="tk-prop">security</span>: <span class="tk-str">"Best Practices"</span>,
+      <span class="tk-prop">status</span>: <span class="tk-str">"Ready to launch 🚀"</span>
+    };
+  }
+};</code></pre>
+
+              <pre class="code-panel" data-panel="services" hidden><code>{
+  <span class="tk-prop">"webDevelopment"</span>: <span class="tk-str">"<bdi>مواقع وتطبيقات متجاوبة</bdi>"</span>,
+  <span class="tk-prop">"backendAPIs"</span>: <span class="tk-str">"Node.js / Python / REST"</span>,
+  <span class="tk-prop">"databases"</span>: <span class="tk-str">"PostgreSQL &amp; MongoDB"</span>,
+  <span class="tk-prop">"dashboards"</span>: <span class="tk-str">"<bdi>لوحات تحكم ومتاجر مخصصة</bdi>"</span>,
+  <span class="tk-prop">"optimization"</span>: <span class="tk-str">"<bdi>تحسين السرعة والأمان</bdi>"</span>,
+  <span class="tk-prop">"availability"</span>: <span class="tk-bool">true</span>
+}</code></pre>
+
+              <pre class="code-panel" data-panel="stack" hidden><code><span class="tk-kw">type</span> <span class="tk-id">TechStack</span> = {
+  <span class="tk-prop">frontend</span>: <span class="tk-str">"HTML5"</span> | <span class="tk-str">"CSS3"</span> | <span class="tk-str">"JavaScript"</span> | <span class="tk-str">"React"</span>;
+  <span class="tk-prop">backend</span>: <span class="tk-str">"Node.js"</span> | <span class="tk-str">"Express"</span> | <span class="tk-str">"Python"</span>;
+  <span class="tk-prop">database</span>: <span class="tk-str">"PostgreSQL"</span> | <span class="tk-str">"MySQL"</span> | <span class="tk-str">"MongoDB"</span>;
+  <span class="tk-prop">devops</span>: <span class="tk-str">"Git"</span> | <span class="tk-str">"Docker"</span> | <span class="tk-str">"CI/CD"</span>;
+};
+
+<span class="tk-cm">// كود منظم، سريع، وجاهز للتطوير المستقبلي</span></code></pre>
+            </div>
+
+            <div class="code-window__footer" dir="ltr">
+              <span class="terminal-dot" aria-hidden="true"></span>
+              <span>build passed • 0 errors • ready</span>
+              <span class="terminal-lang">UTF-8 • RTL</span>
+            </div>
+          </div>
+
+          <!-- بطاقة الشعار العائمة -->
+          <div class="hero-logo-card" aria-hidden="true">
+            <img src="assets/logo.png" alt="" class="hero-logo-card__img">
+            <div>
+              <strong>هوية تقنية مميزة</strong>
+              <small>أداء • إبداع • جودة</small>
+            </div>
+          </div>
+
+          <!-- شارة جودة الكود -->
+          <div class="hero-chip" aria-hidden="true">
+            <span class="hero-chip__icon">✓</span>
+            <div>
+              <strong>كود نظيف 100%</strong>
+              <small>متجاوب مع كافة الشاشات</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         قسم الخدمات البرمجية (Services)
+         ================================================================ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">ماذا أقدم؟</span>
+          <h2 class="section-title">خدمات تطوير البرمجيات</h2>
+          <p class="section-subtitle">
+            حلول برمجية عملية ومصممة بعناية لتلائم احتياجات مشروعك وتمنح مستخدميك تجربة سريعة وسلسة.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <!-- خدمة 1 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon accent-cyan" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-card__title">تطوير مواقع الويب والواجهات</h3>
+            <p class="service-card__desc">
+              بناء مواقع تعريفية وصفحات هبوط وتطبيقات ويب تفاعلية بدعم مثالي للغة العربية (RTL) وسرعة تحميل عالية على الجوال والحاسوب.
+            </p>
+            <div class="tag-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>React</span>
+            </div>
+            <button type="button" class="service-card__link" data-service="تطوير مواقع الويب والواجهات">
+              اطلب هذه الخدمة
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <!-- خدمة 2 -->
+          <article class="service-card service-card--featured reveal reveal--delay">
+            <span class="service-card__badge">الأكثر طلباً</span>
+            <div class="service-card__icon accent-lime" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+              </svg>
+            </div>
+            <h3 class="service-card__title">الأنظمة الخلفية وواجهات API</h3>
+            <p class="service-card__desc">
+              تطوير خوادم آمنة ومستقرة وواجهات برمجة تطبيقات (RESTful APIs) مع إدارة المصادقة، الصلاحيات، والربط مع الخدمات الخارجية.
+            </p>
+            <div class="tag-list">
+              <span>Node.js</span>
+              <span>Python</span>
+              <span>REST API</span>
+              <span>Auth</span>
+            </div>
+            <button type="button" class="service-card__link" data-service="الأنظمة الخلفية وواجهات API">
+              اطلب هذه الخدمة
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <!-- خدمة 3 -->
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon accent-coral" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3 class="service-card__title">تصميم وإدارة قواعد البيانات</h3>
+            <p class="service-card__desc">
+              بناء مخططات قواعد بيانات منظمة وفعّالة تضمن سلامة البيانات وسرعة الاستعلامات مع سهولة التوسع المستقبلي لمشروعك.
+            </p>
+            <div class="tag-list">
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>MongoDB</span>
+            </div>
+            <button type="button" class="service-card__link" data-service="تصميم وإدارة قواعد البيانات">
+              اطلب هذه الخدمة
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <!-- خدمة 4 -->
+          <article class="service-card reveal">
+            <div class="service-card__icon accent-lime" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                <path d="M3 9h18M9 21V9"></path>
+              </svg>
+            </div>
+            <h3 class="service-card__title">لوحات التحكم والمتاجر المخصصة</h3>
+            <p class="service-card__desc">
+              إنشاء لوحات تحكم إدارية واضحة لعرض الإحصائيات وإدارة المحتوى والمستخدمين والطلبات بتجربة استخدام سهلة وعملية.
+            </p>
+            <div class="tag-list">
+              <span>Dashboard</span>
+              <span>Charts</span>
+              <span>E-Commerce</span>
+            </div>
+            <button type="button" class="service-card__link" data-service="لوحات التحكم والمتاجر المخصصة">
+              اطلب هذه الخدمة
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <!-- خدمة 5 -->
+          <article class="service-card reveal reveal--delay">
+            <div class="service-card__icon accent-coral" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </div>
+            <h3 class="service-card__title">تجربة المستخدم والواجهات UI/UX</h3>
+            <p class="service-card__desc">
+              تحويل الأفكار إلى واجهات حديثة وجذابة تراعي سهولة التصفح وتباين الألوان وإمكانية الوصول لضمان رضا المستخدمين.
+            </p>
+            <div class="tag-list">
+              <span>UI Design</span>
+              <span>Prototypes</span>
+              <span>Accessibility</span>
+            </div>
+            <button type="button" class="service-card__link" data-service="تجربة المستخدم والواجهات UI/UX">
+              اطلب هذه الخدمة
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </article>
+
+          <!-- خدمة 6 -->
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon accent-cyan" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-card__title">تحسين الأداء والصيانة والأمان</h3>
+            <p class="service-card__desc">
+              فحص الأخطاء البرمجية، تسريع تحميل الصفحات، إعادة هيكلة الكود (Refactoring)، وتطبيق أفضل ممارسات الحماية والنشر.
+            </p>
+            <div class="tag-list">
+              <span>Performance</span>
+              <span>Security</span>
+              <span>Deployment</span>
+            </div>
+            <button type="button" class="service-card__link" data-service="تحسين الأداء والصيانة والأمان">
+              اطلب هذه الخدمة
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         قسم التقنيات والأدوات (Tech Stack)
+         ================================================================ -->
+    <section class="section stack" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">الأدوات والمهارات</span>
+          <h2 class="section-title">التقنيات التي أعمل بها</h2>
+          <p class="section-subtitle">
+            أختار التقنية الأنسب لطبيعة كل مشروع لضمان التوازن بين السرعة والموثوقية وسهولة الصيانة.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="تصفية التقنيات">
+          <button type="button" class="filter-btn is-active" data-stack-filter="all">الكل</button>
+          <button type="button" class="filter-btn" data-stack-filter="frontend">الواجهات الأمامية</button>
+          <button type="button" class="filter-btn" data-stack-filter="backend">الأنظمة الخلفية</button>
+          <button type="button" class="filter-btn" data-stack-filter="data">قواعد البيانات والأدوات</button>
+        </div>
+
+        <div class="stack__grid reveal" id="stackGrid">
+          <div class="stack-item" data-cat="frontend">
+            <span class="stack-item__badge accent-coral">H5</span>
+            <strong>HTML5</strong>
+            <small>هيكلة دلالية</small>
+          </div>
+          <div class="stack-item" data-cat="frontend">
+            <span class="stack-item__badge accent-cyan">C3</span>
+            <strong>CSS3 / Flexbox / Grid</strong>
+            <small>تصميم متجاوب</small>
+          </div>
+          <div class="stack-item" data-cat="frontend">
+            <span class="stack-item__badge accent-lime">JS</span>
+            <strong>JavaScript (ES6+)</strong>
+            <small>تفاعلية عالية</small>
+          </div>
+          <div class="stack-item" data-cat="frontend">
+            <span class="stack-item__badge accent-cyan">TS</span>
+            <strong>TypeScript</strong>
+            <small>أمان الأنواع</small>
+          </div>
+          <div class="stack-item" data-cat="frontend">
+            <span class="stack-item__badge accent-cyan">Re</span>
+            <strong>React</strong>
+            <small>مكونات قابلة لإعادة الاستخدام</small>
+          </div>
+          <div class="stack-item" data-cat="backend">
+            <span class="stack-item__badge accent-lime">No</span>
+            <strong>Node.js & Express</strong>
+            <small>خوادم سريعة</small>
+          </div>
+          <div class="stack-item" data-cat="backend">
+            <span class="stack-item__badge accent-coral">Py</span>
+            <strong>Python</strong>
+            <small>أتمتة وواجهات API</small>
+          </div>
+          <div class="stack-item" data-cat="backend">
+            <span class="stack-item__badge accent-cyan">AP</span>
+            <strong>RESTful APIs</strong>
+            <small>ربط وتكامل</small>
+          </div>
+          <div class="stack-item" data-cat="data">
+            <span class="stack-item__badge accent-cyan">PG</span>
+            <strong>PostgreSQL</strong>
+            <small>بيانات علائقية</small>
+          </div>
+          <div class="stack-item" data-cat="data">
+            <span class="stack-item__badge accent-lime">MG</span>
+            <strong>MongoDB</strong>
+            <small>بيانات مرنة</small>
+          </div>
+          <div class="stack-item" data-cat="data">
+            <span class="stack-item__badge accent-coral">Gt</span>
+            <strong>Git & GitHub</strong>
+            <small>إدارة الإصدارات</small>
+          </div>
+          <div class="stack-item" data-cat="data">
+            <span class="stack-item__badge accent-cyan">Dk</span>
+            <strong>Docker</strong>
+            <small>بيئات نشر موثوقة</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         قسم الأعمال المختارة (Projects Showcase)
+         ================================================================ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">نماذج مختارة</span>
+          <h2 class="section-title">مشاريع تعكس أسلوب عملي</h2>
+          <p class="section-subtitle">
+            أمثلة لأنظمة ومنصات تم تطويرها بتركيز على وضوح الواجهة وكفاءة البنية البرمجية.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <article class="project-card reveal">
+            <div class="project-card__preview preview-cyan">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mockup-line w-60"></div>
+                <div class="mockup-cols">
+                  <div class="mockup-box"></div>
+                  <div class="mockup-box"></div>
+                  <div class="mockup-box active"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat">تطبيق ويب متكامل</span>
+              <h3>منصة إدارة المهام والفرق</h3>
+              <p>نظام تفاعلي لتتبع المهام، توزيع الأدوار، وعرض تقدم المشاريع في الوقت الفعلي بواجهة عربية سهلة.</p>
+              <div class="tag-list">
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+              </div>
+              <button type="button" class="service-card__link project-open-btn" data-project="tasks">
+                تفاصيل المشروع
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay">
+            <div class="project-card__preview preview-lime">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mockup-chart">
+                  <span style="height:35%"></span>
+                  <span style="height:55%"></span>
+                  <span style="height:45%"></span>
+                  <span style="height:78%"></span>
+                  <span style="height:92%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat">لوحة تحكم وتحليلات</span>
+              <h3>لوحة إدارة متجر إلكتروني</h3>
+              <p>واجهة تحكم متكاملة لمراقبة المبيعات، إدارة المخزون، معالجة الطلبات، وتصدير التقارير الدورية.</p>
+              <div class="tag-list">
+                <span>React</span>
+                <span>REST API</span>
+                <span>Charts</span>
+              </div>
+              <button type="button" class="service-card__link project-open-btn" data-project="store">
+                تفاصيل المشروع
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--delay-2">
+            <div class="project-card__preview preview-coral">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mockup-code">
+                  <span>GET /api/v1/courses</span>
+                  <span class="ok">200 OK • 42ms</span>
+                  <span>POST /api/v1/enroll</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat">واجهة برمجية وموقع</span>
+              <h3>بوابة تعليمية تفاعلية</h3>
+              <p>منصة عرض دورات تدريبية مع تسجيل دخول آمن، تتبع مستوى الإنجاز، وبنية API سريعة الاستجابة.</p>
+              <div class="tag-list">
+                <span>HTML/CSS</span>
+                <span>Python</span>
+                <span>MongoDB</span>
+              </div>
+              <button type="button" class="service-card__link project-open-btn" data-project="edu">
+                تفاصيل المشروع
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         منهجية العمل (Process)
+         ================================================================ -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">كيف نعمل معاً؟</span>
+          <h2 class="section-title">خطوات تنفيذ واضحة ومنظمة</h2>
+        </div>
+
+        <div class="process__grid">
+          <div class="process-step reveal">
+            <span class="process-step__num">01</span>
+            <h3>الفهم والتحليل</h3>
+            <p>مناقشة الفكرة والأهداف وتحديد المتطلبات الوظيفية والتقنية بدقة قبل كتابة أي سطر كود.</p>
+          </div>
+          <div class="process-step reveal reveal--delay">
+            <span class="process-step__num">02</span>
+            <h3>التصميم والهيكلة</h3>
+            <p>إعداد تصور الواجهات، تدفق المستخدم، وهيكلة قاعدة البيانات والواجهات البرمجية.</p>
+          </div>
+          <div class="process-step reveal reveal--delay-2">
+            <span class="process-step__num">03</span>
+            <h3>التطوير والاختبار</h3>
+            <p>كتابة كود نظيف وموثّق مع اختبار التجاوب والأداء والأمان على مختلف الأجهزة والمتصفحات.</p>
+          </div>
+          <div class="process-step reveal reveal--delay-3">
+            <span class="process-step__num">04</span>
+            <h3>الإطلاق والدعم</h3>
+            <p>نشر المشروع وتسليمه جاهزاً للعمل مع متابعة ما بعد الإطلاق وتوفير الدعم الفني.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         قسم التواصل (Contact)
+         ================================================================ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__info reveal">
+          <span class="eyebrow">لنبدأ مشروعك</span>
+          <h2 class="section-title">هل لديك فكرة برمجية أو موقع تريد بناءه؟</h2>
+          <p class="contact__desc">
+            أرسل تفاصيل مشروعك عبر النموذج التالي وسأعود إليك برد واضح يتضمن التصور المقترح والمدة الزمنية التقديرية.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-list__icon accent-cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div>
+                <strong>البريد الإلكتروني</strong>
+                <a href="mailto:hello@merghad.dev" dir="ltr">hello@merghad.dev</a>
+              </div>
+            </li>
+
+            <li>
+              <span class="contact-list__icon accent-lime" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </span>
+              <div>
+                <strong>نطاق العمل</strong>
+                <span>عمل عن بُعد — متاح للعملاء حول العالم</span>
+              </div>
+            </li>
+
+            <li>
+              <span class="contact-list__icon accent-coral" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <strong>سرعة الاستجابة</strong>
+                <span>خلال أقل من 24 ساعة عمل</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact__form-card reveal reveal--delay">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">الاسم الكامل <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك" required autocomplete="name">
+                <span class="field-error" id="fullNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" dir="ltr" required autocomplete="email">
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">الخدمة المطلوبة</label>
+              <select id="service" name="service">
+                <option value="">اختر خدمة (اختياري)</option>
+                <option value="تطوير مواقع الويب والواجهات">تطوير مواقع الويب والواجهات</option>
+                <option value="الأنظمة الخلفية وواجهات API">الأنظمة الخلفية وواجهات API</option>
+                <option value="تصميم وإدارة قواعد البيانات">تصميم وإدارة قواعد البيانات</option>
+                <option value="لوحات التحكم والمتاجر المخصصة">لوحات التحكم والمتاجر المخصصة</option>
+                <option value="تجربة المستخدم والواجهات UI/UX">تجربة المستخدم والواجهات UI/UX</option>
+                <option value="تحسين الأداء والصيانة والأمان">تحسين الأداء والصيانة والأمان</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">تفاصيل المشروع <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="اشرح باختصار فكرتك أو الخدمة التي تحتاجها..." required></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full" id="submitBtn">
+              <span class="btn__text">إرسال الطلب</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+            <div class="form-success__icon" aria-hidden="true">✓</div>
+            <h3>تم استلام رسالتك بنجاح!</h3>
+            <p id="formSuccessText">شكراً لتواصلك، سيتم الرد عليك في أقرب وقت ممكن.</p>
+            <button type="button" class="btn btn--secondary btn--sm" id="resetFormBtn">إرسال رسالة أخرى</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="footer__brand" aria-label="العودة إلى الرئيسية">
+        <img src="assets/logo.png" alt="شعار الموقع — الرئيسية" class="footer__logo">
+      </a>
+
+      <p class="footer__copy">© 2026 محمد مرغاد — تطوير برمجيات وحلول ويب. جميع الحقوق محفوظة.</p>
+
+      <div class="footer__links">
+        <a href="#home">الرئيسية</a>
+        <a href="#services">خدماتي</a>
+        <a href="#projects">أعمالي</a>
+        <a href="#contact">تواصل</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- زر العودة إلى الأعلى -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- نافذة تفاصيل المشروع (Modal) -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modalClose" aria-label="إغلاق النافذة">×</button>
+      <span class="eyebrow" id="modalCategory"></span>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__desc" id="modalDesc"></p>
+      <h4 class="modal__subtitle">أبرز المميزات المنفذة:</h4>
+      <ul class="modal__features" id="modalFeatures"></ul>
+      <div class="tag-list" id="modalTags"></div>
+      <div class="modal__actions">
+        <a href="#contact" class="btn btn--primary btn--sm" id="modalOrderBtn">اطلب مشروعاً مشابهاً</a>
+        <button type="button" class="btn btn--secondary btn--sm" data-close-modal>إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
